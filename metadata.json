@@ -1,0 +1,5 @@
+{
+  "name": "MineSheet: The Crafter's Planner",
+  "description": "A Minecraft-themed checklist and spreadsheet tool. Input natural language like '64 diamonds and 12 torches' to automatically generate an organized, interactive crafting checklist.",
+  "requestFramePermissions": []
+}
